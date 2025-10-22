@@ -1,0 +1,12 @@
+diff -up asm990/Makefile.orig asm990/Makefile
+--- asm990/Makefile.orig	2025-10-22 22:53:06.643969089 +0200
++++ asm990/Makefile	2025-10-22 22:53:15.165832682 +0200
+@@ -62,7 +62,7 @@ uss:
+ 
+ 
+ asm990: $(ASMOBJS)
+-	$(CC) -o asm990 $(ASMOBJS)
++	$(CC) -o asm990 $(ASMOBJS) $(LDFLAGS)
+ 
+ asm990.tok asm990.err asm990.ptb asm990.sem : asm990.bnf
+ 	chat -l asm990.bnf
